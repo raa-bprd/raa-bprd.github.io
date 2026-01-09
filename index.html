@@ -4,47 +4,134 @@
     <meta charset="UTF-8">
     <title>Dr. Rustam Ali Ahmed</title>
     <meta name="viewport" content="width=device-width, initial-scale=1">
+
     <style>
+        :root {
+            --primary: #0d6efd;
+            --dark: #212529;
+            --muted: #6c757d;
+            --bg: #f4f6f9;
+            --card: #ffffff;
+            --border: #e5e7eb;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
         body {
-            font-family: Arial, Helvetica, sans-serif;
-            background: #f8f9fa;
-            color: #212529;
             margin: 0;
-            line-height: 1.6;
+            font-family: "Segoe UI", Roboto, Arial, sans-serif;
+            background: var(--bg);
+            color: var(--dark);
+            line-height: 1.7;
         }
+
         .container {
-            max-width: 900px;
+            max-width: 1000px;
             margin: auto;
-            background: #ffffff;
+            padding: 30px 20px;
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #0d6efd, #084298);
+            color: #fff;
+            padding: 40px 30px;
+            border-radius: 14px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2.2em;
+        }
+
+        .header p {
+            margin-top: 10px;
+            font-size: 1.05em;
+            opacity: 0.95;
+        }
+
+        .badges span {
+            display: inline-block;
+            background: rgba(255,255,255,0.15);
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            margin: 8px 8px 0 0;
+        }
+
+        /* Sections */
+        section {
+            margin-top: 35px;
+        }
+
+        .card {
+            background: var(--card);
             padding: 30px;
+            border-radius: 14px;
+            border: 1px solid var(--border);
         }
-        h1, h2 {
-            color: #0d6efd;
+
+        h2 {
+            color: var(--primary);
+            margin-top: 0;
         }
-        h1 {
-            margin-bottom: 5px;
-        }
-        .subtitle {
-            color: #555;
-            font-size: 1.1em;
-        }
-        hr {
-            border: none;
-            border-top: 1px solid #ddd;
-            margin: 25px 0;
-        }
+
         ul {
             padding-left: 20px;
         }
-        .footer {
-            margin-top: 40px;
-            font-size: 0.9em;
-            color: #666;
+
+        li {
+            margin-bottom: 8px;
         }
+
+        /* Two column layout */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        /* Experience timeline */
+        .timeline-item {
+            margin-bottom: 20px;
+        }
+
+        .timeline-item strong {
+            display: block;
+            color: var(--dark);
+        }
+
+        .timeline-item span {
+            color: var(--muted);
+            font-size: 0.9em;
+        }
+
+        /* Skills */
+        .skills span {
+            display: inline-block;
+            background: #eef2ff;
+            color: #1e40af;
+            padding: 6px 12px;
+            border-radius: 8px;
+            font-size: 0.85em;
+            margin: 6px 6px 0 0;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: var(--muted);
+            font-size: 0.9em;
+        }
+
         a {
-            color: #0d6efd;
+            color: var(--primary);
             text-decoration: none;
         }
+
         a:hover {
             text-decoration: underline;
         }
@@ -54,65 +141,137 @@
 
 <div class="container">
 
-    <h1>Dr. Rustam Ali Ahmed</h1>
-    <div class="subtitle">
-        Assistant Professor (Selection Grade) | Ph.D. (Computer Science & Engineering)<br>
-        Academic & Research Leader | Academic Digital Transformation
+    <!-- HEADER -->
+    <div class="header">
+        <h1>Dr. Rustam Ali Ahmed</h1>
+        <p>
+            Assistant Professor (Selection Grade) | Ph.D. (Computer Science & Engineering)<br>
+            Academic & Research Leader | Academic Digital Transformation
+        </p>
+
+        <div class="badges">
+            <span>UG & PG Teaching</span>
+            <span>Ph.D. Supervision</span>
+            <span>Academic Administration & Governance</span>
+            <span>Institutional IT Systems</span>
+        </div>
     </div>
 
-    <hr>
+    <!-- ABOUT -->
+    <section>
+        <div class="card">
+            <h2>About</h2>
+            <p>
+                I am a Ph.D. (Computer Science & Engineering) professional with over
+                <strong>19 years of full-time academic experience</strong>, specializing in
+                academic digital transformation, institutional software systems, and
+                higher education technology platforms.
+            </p>
+            <p>
+                I have served as <strong>Assistant Professor (Selection Grade)</strong> at
+                Sikkim Manipal Institute of Technology, contributing to teaching, research,
+                academic administration, and large-scale university IT initiatives.
+                My academic career includes sustained UG and PG teaching, curriculum delivery,
+                research supervision, and active participation in academic governance
+                and institutional leadership.
+            </p>
+            <p>
+                I currently serve as <strong>Director & CEO</strong> of RWORLD Computer Solutions
+                (OPC) Private Limited, leading consultancy and advisory engagements for
+                mission-critical academic and enterprise systems.
+            </p>
+        </div>
+    </section>
 
-    <h2>About</h2>
-    <p>
-        I am a Ph.D. (Computer Science & Engineering) professional with 19+ years of full-time academic experience and extensive expertise in academic digital transformation, institutional software systems, and cloud-based platforms.
-    </p>
-    <p>
-        I have served as Assistant Professor (Selection Grade) at Sikkim Manipal Institute of Technology, contributing to teaching, research, academic administration, and large-scale university IT initiatives. My academic career includes sustained UG and PG teaching, curriculum delivery, research supervision, and active participation in academic governance and institutional leadership.
-    </p>
-    <p>
-        I am currently Director & CEO of RWORLD Computer Solutions (OPC) Private Limited, where I lead consultancy and development of mission-critical academic and enterprise systems.
-    </p>
+    <!-- EXPERIENCE -->
+    <section>
+        <div class="card">
+            <h2>Professional Experience</h2>
 
-    <hr>
+            <div class="timeline-item">
+                <strong>Director & CEO — RWORLD Computer Solutions (OPC) Pvt. Ltd.</strong>
+                <span>July 2025 – Present</span>
+            </div>
 
-    <h2>Experience</h2>
-    <ul>
-        <li><strong>Director & CEO</strong>, RWORLD Computer Solutions (OPC) Pvt. Ltd. (July 2025 – Present)</li>
-        <li><strong>Director (Part-time / Honorary)</strong>, RWORLD Computer Solutions (July 2020 – June 2025)</li>
-        <li><strong>Assistant Professor (Selection Grade)</strong>, Sikkim Manipal Institute of Technology (Feb 2020 – Jun 2025)</li>
-        <li><strong>Assistant Professor</strong>, Sikkim Manipal Institute of Technology (Oct 2005 – Jan 2020)</li>
-    </ul>
+            <div class="timeline-item">
+                <strong>Director (Part-time / Honorary) — RWORLD Computer Solutions</strong>
+                <span>July 2020 – June 2025</span>
+            </div>
 
-    <hr>
+            <div class="timeline-item">
+                <strong>Assistant Professor (Selection Grade) — SMIT, Sikkim</strong>
+                <span>February 2020 – June 2025</span>
+            </div>
 
-    <h2>Research Interests</h2>
-    <ul>
-        <li>Image Processing & Biometrics</li>
-        <li>Machine Learning & Data Analytics</li>
-        <li>Academic Digital Transformation</li>
-        <li>Institutional IT Systems</li>
-    </ul>
+            <div class="timeline-item">
+                <strong>Assistant Professor — SMIT, Sikkim</strong>
+                <span>October 2005 – January 2020</span>
+            </div>
+        </div>
+    </section>
 
-    <hr>
+    <!-- RESEARCH & TEACHING -->
+    <section>
+        <div class="grid">
+            <div class="card">
+                <h2>Research Interests</h2>
+                <ul>
+                    <li>Image Processing & Biometrics</li>
+                    <li>Machine Learning & Data Analytics</li>
+                    <li>Academic Digital Transformation</li>
+                    <li>Institutional IT Systems</li>
+                </ul>
+            </div>
 
-    <h2>Consulting & Advisory Services</h2>
-    <p>
-        Academic digital transformation, institutional IT systems, higher education technology consulting, software architecture advisory, and cloud-based academic systems.
-    </p>
+            <div class="card">
+                <h2>Teaching & Academic Roles</h2>
+                <ul>
+                    <li>UG & PG Teaching (Computer Science & IT)</li>
+                    <li>Ph.D. Supervision & Research Guidance</li>
+                    <li>Head, IT Council</li>
+                    <li>Chairman, Institutional Software Teams</li>
+                    <li>Academic Committees & Governance</li>
+                </ul>
+            </div>
+        </div>
+    </section>
 
-    <hr>
+    <!-- SERVICES -->
+    <section>
+        <div class="card">
+            <h2>Consulting & Advisory Services</h2>
+            <p>
+                I provide advisory and consultancy services focused on academic digital
+                transformation and higher education technology solutions.
+            </p>
 
-    <h2>Contact</h2>
-    <p>
-        📍 Barpeta Road, Assam, India<br>
-        📧 <a href="mailto:ahmed.rustam77@gmail.com">ahmed.rustam77@gmail.com</a><br>
-        🔗 <a href="https://www.linkedin.com/in/dr-rustam-ali-ahmed-61938949/" target="_blank">LinkedIn Profile</a><br>
-        💻 <a href="https://github.com/raa-bprd" target="_blank">GitHub</a>
-    </p>
+            <div class="skills">
+                <span>Academic Digital Transformation</span>
+                <span>Institutional ERP & SIS</span>
+                <span>Admission & Examination Systems</span>
+                <span>LMS & e-Governance</span>
+                <span>Software Architecture Advisory</span>
+                <span>Cloud-Based Academic Systems</span>
+            </div>
+        </div>
+    </section>
 
-    <div class="footer">
+    <!-- CONTACT -->
+    <section>
+        <div class="card">
+            <h2>Contact</h2>
+            <p>
+                📍 Barpeta Road, Assam, India<br>
+                📧 <a href="mailto:ahmed.rustam77@gmail.com">ahmed.rustam77@gmail.com</a><br>
+                🔗 <a href="https://www.linkedin.com/in/dr-rustam-ali-ahmed-61938949/" target="_blank">LinkedIn</a><br>
+                💻 <a href="https://github.com/raa-bprd" target="_blank">GitHub</a>
+            </p>
+        </div>
+    </section>
+
+    <footer>
         © Dr. Rustam Ali Ahmed
-    </div>
+    </footer>
 
 </div>
 
